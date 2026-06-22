@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AURA & GLOW — Luxury Scented Candles</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles_scroll_fx.css" />
+</head>
+
+<body>
+
+  <!-- ======= HEADER ======= -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="logo" href="#" data-page="home">
+        <span class="logo-icon">✦</span>
+        <span class="logo-text">AURA <em>&amp;</em> GLOW</span>
+      </a>
+      <nav class="main-nav" id="main-nav">
+        <a href="#" class="nav-link active" data-page="home">Home</a>
+        <a href="#" class="nav-link" data-page="shop">Shop</a>
+        <a href="#" class="nav-link" data-page="about">About</a>
+        <a href="#" class="nav-link" data-page="contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="cart-btn" id="cart-btn" aria-label="Open cart">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          <span class="cart-badge" id="cart-badge">0</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ======= PAGES WRAPPER ======= -->
+  <main class="pages-wrapper">
+
+    <!-- === HOME PAGE === -->
+    <section class="page active" id="page-home">
+
+      <!-- Hero -->
+      <div class="hero">
+        <div class="hero-overlay"></div>
+        <img src="https://images.unsplash.com/photo-1602523961358-f9f03dd557db?w=1600&q=80" alt="Luxury candle ambience" class="hero-bg" />
+        <div class="hero-content">
+          <p class="hero-eyebrow">Handcrafted in Small Batches</p>
+          <h1 class="hero-heading">Illuminating<br /><em>Your Moments</em></h1>
+          <p class="hero-sub">Each candle is a meditation — poured with intention, scented with the finest botanical essences, and designed to transform ordinary spaces into sanctuaries of warmth.</p>
+          <button class="btn btn-gold" data-page="shop">Shop Our Collection</button>
+        </div>
+      </div>
+
+      <!-- Brand Bar -->
+      <div class="brand-bar">
+        <div class="brand-bar-inner">
+          <span>✦ 100% Organic Soy Wax</span>
+          <span>✦ Essential Oils Only</span>
+          <span>✦ Hand-Poured in Small Batches</span>
+          <span>✦ Clean, Toxin-Free Burn</span>
+        </div>
+      </div>
+
+      <!-- Featured Products -->
+      <section class="home-featured">
+        <div class="section-header">
+          <p class="section-eyebrow">Bestsellers</p>
+          <h2 class="section-title">Our Most Beloved Scents</h2>
+        </div>
+        <div class="featured-grid">
+          <div class="featured-card" data-product-id="2">
+            <div class="featured-img-wrap">
+              <img src="https://images.unsplash.com/photo-1572635148818-ef6fd45eb394?w=800&q=80" alt="Jasmine & Wild Rose" />
+              <div class="featured-overlay">
+                <button class="btn btn-outline quick-view-btn" data-product-id="2">Quick View</button>
+              </div>
+            </div>
+            <div class="featured-info">
+              <h3>Jasmine &amp; Wild Rose</h3>
+              <p class="featured-desc">A delicate bloom of jasmine petals and wild-harvested rose — romantic and serene.</p>
+              <div class="featured-footer">
+                <span class="price">$48.00</span>
+                <button class="btn btn-ghost add-to-cart-btn" data-product-id="2">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="featured-card" data-product-id="4">
+            <div class="featured-img-wrap">
+              <img src="https://images.unsplash.com/photo-1608181831718-c9e8f52b1fb0?w=800&q=80" alt="Sandalwood & Amber" />
+              <div class="featured-overlay">
+                <button class="btn btn-outline quick-view-btn" data-product-id="4">Quick View</button>
+              </div>
+            </div>
+            <div class="featured-info">
+              <h3>Sandalwood &amp; Amber</h3>
+              <p class="featured-desc">Deep, resinous warmth that wraps the senses — earthy sandalwood anchored by golden amber.</p>
+              <div class="featured-footer">
+                <span class="price">$52.00</span>
+                <button class="btn btn-ghost add-to-cart-btn" data-product-id="4">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+          <div class="featured-card" data-product-id="1">
+            <div class="featured-img-wrap">
+              <img src="https://images.unsplash.com/photo-1603905581987-1f0aa09e0596?w=800&q=80" alt="Bergamot & Cedarwood" />
+              <div class="featured-overlay">
+                <button class="btn btn-outline quick-view-btn" data-product-id="1">Quick View</button>
+              </div>
+            </div>
+            <div class="featured-info">
+              <h3>Bergamot &amp; Cedarwood</h3>
+              <p class="featured-desc">Sun-kissed Italian bergamot with grounding cedarwood — bright, balanced, and enduring.</p>
+              <div class="featured-footer">
+                <span class="price">$45.00</span>
+                <button class="btn btn-ghost add-to-cart-btn" data-product-id="1">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="featured-cta">
+          <button class="btn btn-gold" data-page="shop">View Full Collection</button>
+        </div>
+      </section>
+
+      <!-- Process Section -->
+      <section class="process-section">
+        <div class="section-header light">
+          <p class="section-eyebrow">Our Process</p>
+          <h2 class="section-title">Crafted with Intention</h2>
+        </div>
+        <div class="process-grid">
+          <div class="process-step">
+            <div class="process-icon">🌿</div>
+            <h4>Botanically Sourced</h4>
+            <p>Every fragrance begins with ethically sourced botanical extracts and pure essential oils — no synthetic shortcuts.</p>
+          </div>
+          <div class="process-step">
+            <div class="process-icon">🕯️</div>
+            <h4>Hand-Poured</h4>
+            <p>Each candle is poured by hand in small batches, allowing us to control temperature and fragrance density with precision.</p>
+          </div>
+          <div class="process-step">
+            <div class="process-icon">✦</div>
+            <h4>Slow-Cured</h4>
+            <p>We allow every candle to cure for 72 hours before it leaves our studio — ensuring the deepest, most even scent throw.</p>
+          </div>
+          <div class="process-step">
+            <div class="process-icon">♻️</div>
+            <h4>Sustainably Delivered</h4>
+            <p>Packaged in recycled materials with plant-based inks. Our vessels are designed to be refilled or repurposed.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials -->
+      <section class="testimonials-section">
+        <div class="section-header">
+          <p class="section-eyebrow">What They Say</p>
+          <h2 class="section-title">Voices of Our Community</h2>
+        </div>
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text">"The Sandalwood &amp; Amber has become a ritual in our home. The throw is extraordinary — it fills every corner with this deeply comforting warmth. Nothing else comes close."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">S</div>
+              <div>
+                <strong>Sophia M.</strong>
+                <span>London, UK</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text">"I've tried dozens of luxury candle brands. AURA &amp; GLOW is on another level entirely. The Jasmine &amp; Wild Rose is the most nuanced floral scent I've ever encountered."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">A</div>
+              <div>
+                <strong>Amara K.</strong>
+                <span>New York, USA</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="stars">★★★★★</div>
+            <p class="testimonial-text">"The packaging alone is a gift. Inside, the candle burns perfectly clean and evenly. I gave three as hostess gifts and everyone called me within a week asking where to order more."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">C</div>
+              <div>
+                <strong>Camille R.</strong>
+                <span>Paris, France</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </section>
+
+    <!-- === SHOP PAGE === -->
+    <section class="page" id="page-shop">
+      <div class="page-hero shop-hero">
+        <h1>The Collection</h1>
+        <p>Every scent, a story. Every flame, a moment.</p>
+      </div>
+      <div class="shop-layout">
+        <!-- Sidebar -->
+        <aside class="shop-sidebar">
+          <div class="filter-group">
+            <h4 class="filter-title">Scent Family</h4>
+            <label class="filter-option"><input type="checkbox" name="scent" value="floral" /> Floral</label>
+            <label class="filter-option"><input type="checkbox" name="scent" value="woody" /> Woody</label>
+            <label class="filter-option"><input type="checkbox" name="scent" value="citrus" /> Citrus</label>
+            <label class="filter-option"><input type="checkbox" name="scent" value="fresh" /> Fresh &amp; Green</label>
+          </div>
+          <div class="filter-group">
+            <h4 class="filter-title">Size</h4>
+            <label class="filter-option"><input type="checkbox" name="size" value="8oz" /> 8 oz — Classic</label>
+            <label class="filter-option"><input type="checkbox" name="size" value="12oz" /> 12 oz — Grande</label>
+          </div>
+          <div class="filter-group">
+            <h4 class="filter-title">Price</h4>
+            <div class="price-slider-wrap">
+              <input type="range" id="price-range" min="0" max="100" value="100" class="price-slider" />
+              <div class="price-labels">
+                <span>$0</span>
+                <span id="price-max-label">Up to $100</span>
+              </div>
+            </div>
+          </div>
+          <button class="btn btn-outline reset-filters-btn" id="reset-filters">Clear Filters</button>
+        </aside>
+
+        <!-- Product Grid -->
+        <div class="shop-main">
+          <div class="shop-toolbar">
+            <p class="product-count"><span id="visible-count">6</span> products</p>
+            <select class="sort-select" id="sort-select">
+              <option value="default">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+            </select>
+          </div>
+          <div class="product-grid" id="product-grid">
+
+            <div class="product-card" data-id="1" data-scent="citrus" data-size="12oz" data-price="45">
+              <div class="product-img-wrap">
+                <img src="https://images.unsplash.com/photo-1603905581987-1f0aa09e0596?w=600&q=80" alt="Bergamot & Cedarwood" loading="lazy" />
+                <div class="product-badge">Bestseller</div>
+                <div class="product-hover-overlay">
+                  <button class="btn btn-outline quick-view-btn" data-product-id="1">Quick View</button>
+                </div>
+              </div>
+              <div class="product-info">
+                <span class="product-scent-tag">Citrus</span>
+                <h3 class="product-name">Bergamot &amp; Cedarwood</h3>
+                <p class="product-size">12 oz — Grande</p>
+                <div class="product-footer">
+                  <span class="price">$45.00</span>
+                  <button class="add-to-cart-btn btn-icon" data-product-id="1" aria-label="Add to cart">+</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card" data-id="2" data-scent="floral" data-size="8oz" data-price="48">
+              <div class="product-img-wrap">
+                <img src="https://images.unsplash.com/photo-1572635148818-ef6fd45eb394?w=600&q=80" alt="Jasmine & Wild Rose" loading="lazy" />
+                <div class="product-badge">New</div>
+                <div class="product-hover-overlay">
+                  <button class="btn btn-outline quick-view-btn" data-product-id="2">Quick View</button>
+                </div>
+              </div>
+              <div class="product-info">
+                <span class="product-scent-tag">Floral</span>
+                <h3 class="product-name">Jasmine &amp; Wild Rose</h3>
+                <p class="product-size">8 oz — Classic</p>
+                <div class="product-footer">
+                  <span class="price">$48.00</span>
+                  <button class="add-to-cart-btn btn-icon" data-product-id="2" aria-label="Add to cart">+</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card" data-id="3" data-scent="fresh" data-size="8oz" data-price="42">
+              <div class="product-img-wrap">
+                <img src="https://images.unsplash.com/photo-1616169201999-849c86c3f0f3?w=600&q=80" alt="Linen & Morning Dew" loading="lazy" />
+                <div class="product-hover-overlay">
+                  <button class="btn btn-outline quick-view-btn" data-product-id="3">Quick View</button>
+                </div>
+              </div>
+              <div class="product-info">
+                <span class="product-scent-tag">Fresh</span>
+                <h3 class="product-name">Linen &amp; Morning Dew</h3>
+                <p class="product-size">8 oz — Classic</p>
+                <div class="product-footer">
+                  <span class="price">$42.00</span>
+                  <button class="add-to-cart-btn btn-icon" data-product-id="3" aria-label="Add to cart">+</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card" data-id="4" data-scent="woody" data-size="12oz" data-price="52">
+              <div class="product-img-wrap">
+                <img src="https://images.unsplash.com/photo-1608181831718-c9e8f52b1fb0?w=600&q=80" alt="Sandalwood & Amber" loading="lazy" />
+                <div class="product-badge">Favourite</div>
+                <div class="product-hover-overlay">
+                  <button class="btn btn-outline quick-view-btn" data-product-id="4">Quick View</button>
+                </div>
+              </div>
+              <div class="product-info">
+                <span class="product-scent-tag">Woody</span>
+                <h3 class="product-name">Sandalwood &amp; Amber</h3>
+                <p class="product-size">12 oz — Grande</p>
+                <div class="product-footer">
+                  <span class="price">$52.00</span>
+                  <button class="add-to-cart-btn btn-icon" data-product-id="4" aria-label="Add to cart">+</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card" data-id="5" data-scent="floral" data-size="12oz" data-price="55">
+              <div class="product-img-wrap">
+                <img src="https://images.unsplash.com/photo-1599643477877-530eb83abc8e?w=600&q=80" alt="Peony & White Tea" loading="lazy" />
+                <div class="product-hover-overlay">
+                  <button class="btn btn-outline quick-view-btn" data-product-id="5">Quick View</button>
+                </div>
+              </div>
+              <div class="product-info">
+                <span class="product-scent-tag">Floral</span>
+                <h3 class="product-name">Peony &amp; White Tea</h3>
+                <p class="product-size">12 oz — Grande</p>
+                <div class="product-footer">
+                  <span class="price">$55.00</span>
+                  <button class="add-to-cart-btn btn-icon" data-product-id="5" aria-label="Add to cart">+</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="product-card" data-id="6" data-scent="woody" data-size="8oz" data-price="46">
+              <div class="product-img-wrap">
+                <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80" alt="Oud & Black Pepper" loading="lazy" />
+                <div class="product-badge">Limited</div>
+                <div class="product-hover-overlay">
+                  <button class="btn btn-outline quick-view-btn" data-product-id="6">Quick View</button>
+                </div>
+              </div>
+              <div class="product-info">
+                <span class="product-scent-tag">Woody</span>
+                <h3 class="product-name">Oud &amp; Black Pepper</h3>
+                <p class="product-size">8 oz — Classic</p>
+                <div class="product-footer">
+                  <span class="price">$46.00</span>
+                  <button class="add-to-cart-btn btn-icon" data-product-id="6" aria-label="Add to cart">+</button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+          <div class="no-products-msg" id="no-products-msg" style="display:none;">
+            <p>No candles match your current filters.</p>
+            <button class="btn btn-ghost" id="no-results-reset">Clear Filters</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- === PRODUCT DETAIL PAGE === -->
+    <section class="page" id="page-product-detail">
+      <div class="product-detail-layout">
+        <div class="detail-gallery">
+          <div class="detail-main-img">
+            <img src="" alt="" id="detail-main-img" />
+          </div>
+          <div class="detail-thumbs" id="detail-thumbs"></div>
+        </div>
+        <div class="detail-info">
+          <span class="detail-scent-tag" id="detail-scent-tag">Citrus</span>
+          <h1 class="detail-name" id="detail-name">Product Name</h1>
+          <div class="detail-stars">★★★★★ <span class="detail-review-count">(24 reviews)</span></div>
+          <p class="detail-price" id="detail-price">$0.00</p>
+          <p class="detail-description" id="detail-description">Description goes here.</p>
+
+          <div class="scent-pyramid">
+            <h4 class="scent-pyramid-title">Scent Pyramid</h4>
+            <div class="scent-tier">
+              <span class="tier-label top">Top</span>
+              <span class="tier-notes" id="detail-top-notes">—</span>
+            </div>
+            <div class="scent-tier">
+              <span class="tier-label heart">Heart</span>
+              <span class="tier-notes" id="detail-heart-notes">—</span>
+            </div>
+            <div class="scent-tier">
+              <span class="tier-label base">Base</span>
+              <span class="tier-notes" id="detail-base-notes">—</span>
+            </div>
+          </div>
+
+          <div class="detail-specs">
+            <div class="spec-item">
+              <span class="spec-icon">🕯️</span>
+              <div>
+                <strong id="detail-burn">50 Hours</strong>
+                <span>Burn Time</span>
+              </div>
+            </div>
+            <div class="spec-item">
+              <span class="spec-icon">🌿</span>
+              <div>
+                <strong>100% Organic</strong>
+                <span>Soy Wax</span>
+              </div>
+            </div>
+            <div class="spec-item">
+              <span class="spec-icon">✦</span>
+              <div>
+                <strong id="detail-size">12 oz</strong>
+                <span>Net Weight</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="detail-size-select">
+            <label class="size-label">Size</label>
+            <div class="size-options" id="detail-size-options">
+              <button class="size-btn active" data-size="8oz">8 oz</button>
+              <button class="size-btn" data-size="12oz">12 oz</button>
+            </div>
+          </div>
+
+          <div class="detail-qty">
+            <label class="size-label">Quantity</label>
+            <div class="qty-control">
+              <button class="qty-btn" id="qty-minus">−</button>
+              <span class="qty-value" id="qty-value">1</span>
+              <button class="qty-btn" id="qty-plus">+</button>
+            </div>
+          </div>
+
+          <button class="btn btn-gold add-to-cart-detail" id="add-to-cart-detail">
+            <span>Add to Cart</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/></svg>
+          </button>
+
+          <!-- Reviews Accordion -->
+          <div class="reviews-accordion">
+            <button class="accordion-trigger" id="reviews-trigger">
+              <span>Customer Reviews</span>
+              <svg class="accordion-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="accordion-body" id="reviews-body">
+              <div class="review-item">
+                <div class="review-header">
+                  <div class="review-stars">★★★★★</div>
+                  <span class="review-author">Isabelle T.</span>
+                  <span class="review-date">March 2025</span>
+                </div>
+                <p>"Absolutely divine. The scent evolves beautifully as it burns — starting citrus-bright and deepening into something warm and woody. My new Sunday ritual."</p>
+              </div>
+              <div class="review-item">
+                <div class="review-header">
+                  <div class="review-stars">★★★★★</div>
+                  <span class="review-author">Marcus L.</span>
+                  <span class="review-date">January 2025</span>
+                </div>
+                <p>"Bought as a gift for my partner and immediately ordered one for myself. The burn is remarkably even and the jar is gorgeous enough to keep forever."</p>
+              </div>
+              <div class="review-item">
+                <div class="review-header">
+                  <div class="review-stars">★★★★☆</div>
+                  <span class="review-author">Nadia R.</span>
+                  <span class="review-date">December 2024</span>
+                </div>
+                <p>"Sophisticated and lasting. I expected it to be good based on the reviews but it genuinely exceeded my expectations. The 72-hour cure time is clearly worth it."</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- === ABOUT PAGE === -->
+    <section class="page" id="page-about">
+      <div class="about-hero">
+        <img src="https://images.unsplash.com/photo-1602523961358-f9f03dd557db?w=1200&q=80" alt="Candlemaking studio" class="about-hero-img" />
+        <div class="about-hero-overlay"></div>
+        <div class="about-hero-text">
+          <p class="section-eyebrow light-eye">Our Story</p>
+          <h1>Born from a<br /><em>Love of Light</em></h1>
+        </div>
+      </div>
+
+      <div class="about-content">
+        <div class="about-intro">
+          <p class="about-lead">AURA &amp; GLOW began in a small London studio in 2019, when our founder Elara Voss found that no candle on the market told the kind of olfactory story she craved — one that evolved, deepened, and lingered like a memory.</p>
+          <p>So she taught herself to pour. She spent two years learning the chemistry of soy wax, the behavior of fragrance molecules at different temperatures, the alchemy of blending essential oils into something that felt alive. She burned through hundreds of failed experiments before the first true success: the candle that would become Bergamot &amp; Cedarwood.</p>
+        </div>
+
+        <div class="about-pillars">
+          <div class="pillar">
+            <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=600&q=80" alt="Soy wax" />
+            <div class="pillar-text">
+              <h3>100% Organic Soy Wax</h3>
+              <p>We use only certified organic soy wax — a renewable, biodegradable resource that burns cleaner and longer than paraffin, with no petroleum byproducts and no soot. It also carries fragrance more faithfully, allowing our essential oil blends to express their full complexity.</p>
+            </div>
+          </div>
+          <div class="pillar pillar-reverse">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80" alt="Essential oils" />
+            <div class="pillar-text">
+              <h3>Pure Essential Oils</h3>
+              <p>Every fragrance in our collection is built entirely from pure essential oils and botanical extracts. No synthetic fragrance oils, no artificial amplifiers. This means each candle smells exactly as nature intended — nuanced, evolving, and honest.</p>
+            </div>
+          </div>
+          <div class="pillar">
+            <img src="https://images.unsplash.com/photo-1607897882765-3de0424dc5e1?w=600&q=80" alt="Hand pouring" />
+            <div class="pillar-text">
+              <h3>Small-Batch Craft</h3>
+              <p>We produce every candle in batches of no more than forty. This lets us monitor each pour individually, adjusting temperature and fragrance load with the care of an artisan rather than the speed of a factory. Every candle that leaves our studio has been handled — and inspected — by human hands.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-mission">
+          <div class="mission-text">
+            <p class="section-eyebrow">Our Mission</p>
+            <h2>A Cleaner Flame for a Cleaner World</h2>
+            <p>We believe luxury and responsibility are not opposites. All our vessels are designed to be refilled or repurposed. Our packaging is 100% recyclable. We donate 2% of every sale to reforestation initiatives across three continents.</p>
+            <p>A candle from AURA &amp; GLOW is not just a luxury object. It is a commitment — to quality, to nature, and to the belief that the smallest rituals can carry the greatest meaning.</p>
+          </div>
+          <div class="mission-numbers">
+            <div class="stat">
+              <strong>5+</strong>
+              <span>Years of Craft</span>
+            </div>
+            <div class="stat">
+              <strong>18</strong>
+              <span>Scent Profiles</span>
+            </div>
+            <div class="stat">
+              <strong>40k+</strong>
+              <span>Candles Poured</span>
+            </div>
+            <div class="stat">
+              <strong>2%</strong>
+              <span>Donated to Reforestation</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- === CONTACT PAGE === -->
+    <section class="page" id="page-contact">
+      <div class="contact-layout">
+        <div class="contact-info">
+          <p class="section-eyebrow">Get in Touch</p>
+          <h2>We'd Love to<br /><em>Hear from You</em></h2>
+          <p class="contact-intro">Whether you're looking for a bespoke fragrance for a special occasion, curious about wholesale, or simply want to share your experience — our team is here.</p>
+
+          <div class="contact-details">
+            <div class="contact-detail-item">
+              <div class="contact-icon">✉</div>
+              <div>
+                <strong>Email</strong>
+                <span>hello@auraandglow.com</span>
+              </div>
+            </div>
+            <div class="contact-detail-item">
+              <div class="contact-icon">📍</div>
+              <div>
+                <strong>Studio</strong>
+                <span>12 Floral Court, Marylebone, London W1U 4PL</span>
+              </div>
+            </div>
+            <div class="contact-detail-item">
+              <div class="contact-icon">🕯️</div>
+              <div>
+                <strong>Hours</strong>
+                <span>Monday–Friday, 9am – 5pm GMT</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a href="#" class="social-link">Instagram</a>
+            <a href="#" class="social-link">Pinterest</a>
+            <a href="#" class="social-link">TikTok</a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap">
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label for="contact-name">Full Name</label>
+              <input type="text" id="contact-name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="contact-email">Email Address</label>
+              <input type="email" id="contact-email" placeholder="you@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="contact-subject">Subject</label>
+              <input type="text" id="contact-subject" placeholder="What's this about?" />
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" rows="6" placeholder="Tell us everything..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-gold">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======= FOOTER ======= -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-newsletter">
+        <h3>Join the Inner Circle</h3>
+        <p>Exclusive launches, ritual guides, and early access — delivered to your inbox.</p>
+        <form class="newsletter-form" id="newsletter-form">
+          <input type="email" id="newsletter-email" placeholder="Your email address" required />
+          <button type="submit" class="btn btn-gold">Subscribe</button>
+        </form>
+      </div>
+
+      <div class="footer-insta">
+        <h4>@auraandglow</h4>
+        <div class="insta-grid">
+          <div class="insta-cell"><img src="https://images.unsplash.com/photo-1602523961358-f9f03dd557db?w=200&h=200&fit=crop&q=70" alt="Instagram" /></div>
+          <div class="insta-cell"><img src="https://images.unsplash.com/photo-1572635148818-ef6fd45eb394?w=200&h=200&fit=crop&q=70" alt="Instagram" /></div>
+          <div class="insta-cell"><img src="https://images.unsplash.com/photo-1608181831718-c9e8f52b1fb0?w=200&h=200&fit=crop&q=70" alt="Instagram" /></div>
+          <div class="insta-cell"><img src="https://images.unsplash.com/photo-1603905581987-1f0aa09e0596?w=200&h=200&fit=crop&q=70" alt="Instagram" /></div>
+          <div class="insta-cell"><img src="https://images.unsplash.com/photo-1599643477877-530eb83abc8e?w=200&h=200&fit=crop&q=70" alt="Instagram" /></div>
+          <div class="insta-cell"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=200&h=200&fit=crop&q=70" alt="Instagram" /></div>
+        </div>
+      </div>
+
+      <div class="footer-nav">
+        <div class="footer-col">
+          <h4>Shop</h4>
+          <a href="#" data-page="shop">All Candles</a>
+          <a href="#" data-page="shop">Floral Collection</a>
+          <a href="#" data-page="shop">Woody Collection</a>
+          <a href="#" data-page="shop">Gift Sets</a>
+        </div>
+        <div class="footer-col">
+          <h4>Studio</h4>
+          <a href="#" data-page="about">Our Story</a>
+          <a href="#" data-page="contact">Contact</a>
+          <a href="#">Wholesale</a>
+          <a href="#">Refill Programme</a>
+        </div>
+        <div class="footer-col">
+          <h4>Help</h4>
+          <a href="#">Shipping &amp; Returns</a>
+          <a href="#">Candle Care</a>
+          <a href="#">FAQ</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+      </div>
+
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-logo">✦ AURA &amp; GLOW</div>
+      <p>&copy; 2025 Aura &amp; Glow Ltd. All rights reserved.</p>
+      <div class="footer-social">
+        <a href="#">IG</a>
+        <a href="#">PIN</a>
+        <a href="#">TK</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======= CART DRAWER ======= -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer">
+    <div class="cart-drawer-header">
+      <h3>Your Cart <span class="cart-drawer-count" id="cart-drawer-count">(0)</span></h3>
+      <button class="cart-close-btn" id="cart-close-btn" aria-label="Close cart">&times;</button>
+    </div>
+    <div class="cart-items-list" id="cart-items-list">
+      <div class="cart-empty" id="cart-empty">
+        <div class="cart-empty-icon">🕯️</div>
+        <p>Your cart is empty.</p>
+        <button class="btn btn-ghost" data-page="shop" id="cart-shop-btn">Browse Collection</button>
+      </div>
+    </div>
+    <div class="cart-drawer-footer" id="cart-drawer-footer" style="display:none;">
+      <div class="cart-subtotal">
+        <span>Subtotal</span>
+        <span class="subtotal-amount" id="cart-subtotal">$0.00</span>
+      </div>
+      <p class="cart-shipping-note">Shipping &amp; taxes calculated at checkout</p>
+      <button class="btn btn-gold checkout-btn" id="checkout-btn">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <!-- ======= TOAST ======= -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
